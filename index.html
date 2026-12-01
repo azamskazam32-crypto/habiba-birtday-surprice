@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Hbiba Appi ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap');
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(145deg,#fff0f5,#f4d9ef,#e6d9ff);
+  color:#653c61;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+section { padding:65px 18px; }
+
+.hero {
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  position:relative;
+  overflow:hidden;
+}
+
+h1,h2 {
+  font-family:'Playfair Display',serif;
+}
+
+h1 {
+  font-size:clamp(38px,9vw,65px);
+  color:#a64e80;
+  margin:12px;
+}
+
+.subtitle {
+  letter-spacing:3px;
+  color:#a16b91;
+  font-size:12px;
+}
+
+.hero p {
+  max-width:330px;
+  line-height:1.9;
+}
+
+.main-btn {
+  background:#b75d91;
+  color:white;
+  padding:14px 27px;
+  border:0;
+  border-radius:40px;
+  font-size:15px;
+  margin-top:18px;
+  cursor:pointer;
+  box-shadow:0 8px 20px #b75d9140;
+}
+
+.main-btn:hover { transform:scale(1.06); }
+
+.balloon-area {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px 15px;
+  max-width:430px;
+  margin:35px auto;
+}
+
+.balloon {
+  height:125px;
+  width:90px;
+  margin:auto;
+  border-radius:50% 50% 45% 45%;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-size:32px;
+  cursor:pointer;
+  box-shadow:inset -9px -10px 15px #0002, 0 8px 15px #0001;
+  animation:float 3s ease-in-out infinite;
+}
+
+.balloon:after {
+  content:"";
+  position:absolute;
+  bottom:-9px;
+  border-left:8px solid transparent;
+  border-right:8px solid transparent;
+  border-bottom:12px solid #d779a6;
+}
+
+.b1 {background:#ed8bb5;}
+.b2 {background:#a88bd6;animation-delay:.5s;}
+.b3 {background:#e9a6a0;animation-delay:1s;}
+.b4 {background:#9dc9c2;animation-delay:1.5s;}
+.b5 {background:#d5a5d8;animation-delay:.7s;}
+.b6 {background:#e8bd79;animation-delay:1.2s;}
+
+@keyframes float {
+  0%,100% {transform:translateY(0) rotate(-3deg);}
+  50% {transform:translateY(-17px) rotate(3deg);}
+}
+
+.balloon-label {
+  font-size:12px;
+  margin-top:12px;
+  color:#85547c;
+}
+
+.wish-box {
+  display:none;
+  background:#ffffffc9;
+  max-width:430px;
+  margin:25px auto;
+  padding:28px;
+  border-radius:25px;
+  box-shadow:0 8px 30px #9c5e8a25;
+  animation:appear .5s ease;
+}
+
+.wish-box h2 { color:#b75d91; }
+
+.wish-box p {line-height:2;}
+
+.close {
+  background:#b75d91;
+  color:white;
+  border:0;
+  border-radius:25px;
+  padding:9px 20px;
+  cursor:pointer;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(20px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  max-width:430px;
+  margin:30px auto;
+}
+
+.gallery img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:18px;
+  box-shadow:0 7px 18px #0002;
+}
+
+.photo-note {
+  font-size:12px;
+  color:#976d8c;
+}
+
+.final {
+  background:#ffffff65;
+  border-radius:30px;
+  max-width:430px;
+  margin:auto;
+  padding:30px 20px;
+}
+
+footer {
+  padding:35px 10px;
+  color:#9c658d;
+  font-size:13px;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  pointer-events:none;
+  animation:rise 7s linear forwards;
+  z-index:10;
+}
+
+@keyframes rise {
+  to {transform:translateY(-110vh) rotate(360deg);opacity:0;}
+}
+
+@media(max-width:350px) {
+  .balloon-area {gap:20px 5px;}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="subtitle">A LITTLE SURPRISE MADE WITH LOVE</div>
+  <h1>Happy Birthday<br>Hbiba Appi 🎂</h1>
+  <p>
+    Today is not an ordinary day...
+    It's the birthday of someone truly special. 💗
+  </p>
+  <button class="main-btn" onclick="document.getElementById('wishes').scrollIntoView({behavior:'smooth'})">
+    Discover Your Surprise 🎁
+  </button>
+  <p>🌸 Made with lots of love 🌸</p>
+</section>
+
+<section id="wishes">
+  <div class="subtitle">SIX LITTLE REASONS TO SMILE</div>
+  <h1 style="font-size:38px">Pop a Balloon 🎈</h1>
+  <p>Har balloon mein chhupa hai ek special message. ❤️</p>
+
+  <div class="balloon-area">
+
+    <div onclick="showWish(0)">
+      <div class="balloon b1">💗</div>
+      <div class="balloon-label">A little love</div>
+    </div>
+
+    <div onclick="showWish(1)">
+      <div class="balloon b2">🌷</div>
+      <div class="balloon-label">A little blessing</div>
+    </div>
+
+    <div onclick="showWish(2)">
+      <div class="balloon b3">✨</div>
+      <div class="balloon-label">A little happiness</div>
+    </div>
+
+    <div onclick="showWish(3)">
+      <div class="balloon b4">🦋</div>
+      <div class="balloon-label">A little dream</div>
+    </div>
+
+    <div onclick="showWish(4)">
+      <div class="balloon b5">💕</div>
+      <div class="balloon-label">A little thank you</div>
+    </div>
+
+    <div onclick="showWish(5)">
+      <div class="balloon b6">🎀</div>
+      <div class="balloon-label">A little prayer</div>
+    </div>
+
+  </div>
+
+  <div class="wish-box" id="wishBox">
+    <h2 id="wishTitle"></h2>
+    <p id="wishText"></p>
+    <button class="close" onclick="closeWish()">Close 💗</button>
+  </div>
+</section>
+
+<section>
+  <div class="subtitle">SOME BEAUTIFUL MEMORIES</div>
+  <h1 style="font-size:38px">Our Memories 📸</h1>
+  <p>Some moments deserve to stay forever. ❤️</p>
+
+  <div class="gallery">
+    <img src="photos/photo1.jpeg" alt="Memory 1">
+    <img src="photos/photo2.jpeg" alt="Memory 2">
+  </div>
+  <p class="photo-note">Beautiful memories, forever in the heart 🌸</p>
+</section>
+
+<section>
+  <div class="final">
+    <div style="font-size:55px">🎂</div>
+    <h1 style="font-size:38px">Dear Hbiba Appi</h1>
+    <p style="line-height:2">
+      Many congratulations on your birthday, Appi. ❤️
+      You have always shown love like a mother
+      and understanding like a friend.
+      May every dream of yours come true.
+      May Allah bless you with endless happiness,
+      good health and success.
+    </p>
+    <h2 style="color:#b75d91">Lots of love! 💕</h2>
+    <p>Keep smiling and shining always. 🌷</p>
+  </div>
+</section>
+
+<footer>
+  Made with ❤️ just for Hbiba Appi<br>
+  A birthday to remember ✨
+</footer>
+
+<script>
+const wishes = [
+  {
+    title:"A little love 💗",
+    text:"once again happy bithday future nurce , hospital mai mujhe kabhii line mai maat lagne dena ."
+  },
+  {
+    title:"A little blessing 🌷",
+    text:"May Allah always protect you, guide you and fill your life with countless blessings."
+  },
+  {
+    title:"A little happiness ✨",
+    text:"May your smile never fade and may every single day bring you a new reason to be happy."
+  },
+  {
+    title:"A little dream 🦋",
+    text:"May every dream in your heart come true. You deserve all the beautiful things in this world."
+  },
+  {
+    title:"A little thank you 💕",
+    text:"Thank you for showing love like a mother and understanding like a friend. You mean so much!"
+  },
+  {
+    title:"A little prayer 🎀",
+    text:"May Allah grant you good health, a peaceful heart, endless happiness and success. Ameen!"
+  }
+];
+
+function showWish(index) {
+  document.getElementById("wishTitle").innerText = wishes[index].title;
+  document.getElementById("wishText").innerText = wishes[index].text;
+  document.getElementById("wishBox").style.display = "block";
+  document.getElementById("wishBox").scrollIntoView({behavior:"smooth",block:"center"});
+  makeHearts();
+}
+
+function closeWish() {
+  document.getElementById("wishBox").style.display = "none";
+}
+
+function makeHearts() {
+  const emojis = ["💗","💕","🌸","✨","💖"];
+  for(let i=0;i<12;i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerText = emojis[Math.floor(Math.random()*emojis.length)];
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (18+Math.random()*18)+"px";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),7000);
+  }
+}
+
+setInterval(()=>{
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = "💗";
+  heart.style.left = Math.random()*100+"vw";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),7000);
+},1800);
+</script>
+
+</body>
+</html>
